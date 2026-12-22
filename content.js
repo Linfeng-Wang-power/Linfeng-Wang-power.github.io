@@ -1,30 +1,29 @@
-// 日常维护入口：个人资料、论文、教育与荣誉。
-// equalContributors 填写需标注共同一作星号的姓名；本人姓名自动加粗。
-// 空的 experience / news / service 数组会自动隐藏对应栏目。
+// Edit profile and publication data here. The Chinese abstracts travel with each paper.
+// Use the author spelling in authors for equalContributors. See README.md for details.
 window.homepage = {
-  "demo": false,
   "profile": {
     "name": "Linfeng Wang",
     "chineseName": "汪琳丰",
-    "initials": "LW",
     "role": "M.S. Student",
     "institution": "East China Normal University",
-    "tagline": "Foundation Models · Time Series Analysis",
     "location": "Shanghai, China",
     "avatar": "person.jpg",
     "email": "lfwang@stu.ecnu.edu.cn",
     "links": [
       {
         "label": "Google Scholar",
-        "url": "https://scholar.google.com/citations?user=cVpjug8AAAAJ&hl=zh-CN"
+        "url": "https://scholar.google.com/citations?user=cVpjug8AAAAJ&hl=zh-CN",
+        "icon": "scholar"
       },
       {
         "label": "GitHub",
-        "url": "https://github.com/Linfeng-Wang-power"
+        "url": "https://github.com/Linfeng-Wang-power",
+        "icon": "github"
       },
       {
         "label": "CV",
-        "url": "汪琳丰 华东师范大学.pdf"
+        "url": "汪琳丰 华东师范大学.pdf",
+        "icon": "file"
       }
     ],
     "wechat": "wlf0435xiao",
@@ -32,22 +31,22 @@ window.homepage = {
   },
   "bio": [
     [
-      "I am currently a Master’s student in Data Science and Engineering at ",
+      "I’m a master’s student in Data Science and Engineering at ",
       {
-        "text": "East China Normal University (ECNU)",
+        "text": "East China Normal University",
         "bold": true
       },
-      ", Shanghai, and a member of the ",
-      {
-        "text": "Decision Intelligence Lab",
-        "url": "https://decisionintelligence.github.io/index"
-      },
-      ". I am advised by Prof. ",
+      " in Shanghai. I work with Prof. ",
       {
         "text": "Chenjuan Guo",
         "url": "https://faculty.ecnu.edu.cn/_s37/gcj/main.psp"
       },
-      ". I am also fortunate to receive guidance from ",
+      " in the ",
+      {
+        "text": "Decision Intelligence Lab",
+        "url": "https://decisionintelligence.github.io/index"
+      },
+      ", with guidance from ",
       {
         "text": "Bin Yang",
         "url": "https://binyangdk.github.io/"
@@ -57,7 +56,7 @@ window.homepage = {
         "text": "Yang Shu",
         "url": "https://faculty.ecnu.edu.cn/_s37/sy2/main.psp"
       },
-      ", and ",
+      " and ",
       {
         "text": "Kai Zhao",
         "url": "https://faculty.ecnu.edu.cn/_s37/zk2_28885/main.psp"
@@ -65,62 +64,91 @@ window.homepage = {
       "."
     ],
     [
-      "My current research focuses on ",
+      "I study ",
       {
-        "text": "Foundation Models",
+        "text": "time series forecasting",
         "bold": true
       },
-      " and ",
+      ". What can a model learn from the timing of a measurement, beyond its value? In ",
       {
-        "text": "Time Series Analysis",
-        "bold": true
+        "text": "QiYao-I",
+        "url": "#qiyao-i"
       },
-      ". For more information, please take a look at my ",
+      ", we use the gaps between observations to guide a foundation model. In ",
       {
-        "text": "CV",
-        "url": "汪琳丰 华东师范大学.pdf"
+        "text": "ARISE",
+        "url": "#arise"
       },
-      ". Feel free to contact me on WeChat: ",
-      {
-        "text": "wlf0435xiao",
-        "bold": true
-      },
-      "."
+      ", we look for similar episodes in the past and learn from what happened next."
     ]
-  ],
-  "interests": [
-    {
-      "title": "Foundation Models",
-      "description": "Multimodal time series foundation models, role-aware modeling of endogenous and exogenous modalities, and retrieval-based adaptation.",
-      "links": [
-        {
-          "label": "QiYao-M",
-          "url": "https://arxiv.org/abs/2609.34842"
-        }
-      ]
-    },
-    {
-      "title": "Time Series Analysis",
-      "description": "Time series forecasting and fair, comprehensive evaluation of irregular time series forecasting methods.",
-      "links": [
-        {
-          "label": "BITS",
-          "url": "https://arxiv.org/abs/2609.33303"
-        }
-      ]
-    }
   ],
   "experience": [
     {
       "title": "NIO",
       "role": "Computer Vision Intern",
       "logo": "nio.png",
-      "description": "Developed computer vision algorithms for battery swap stations and deployed a camera calibration algorithm for battery swap station cameras.",
+      "description": "I developed computer vision algorithms for NIO’s battery swap stations and deployed a system to calibrate the station cameras.",
       "period": "2024.11 — 2025.03"
     }
   ],
   "news": [],
   "papers": [
+    {
+      "title": "QiYao-I: A Manifold Based Foundation Model for Irregular Multivariate Time Series Forecasting",
+      "authors": [
+        "Linfeng Wang",
+        "Ruitong Zhang",
+        "Kai Zhao",
+        "Yang Shu",
+        "Zhongwen Rao",
+        "Meng Wang",
+        "Yijie Li",
+        "Bin Yang",
+        "Chenjuan Guo"
+      ],
+      "equalContributors": [],
+      "venue": "ICLR 2027",
+      "year": "2027",
+      "badge": "QiYao-I",
+      "description": "QiYao-I maps timestamps into a learned space that captures irregular sampling. It uses sampling frequency to share information across variables measured at different times, enabling zero-shot and few-shot forecasting.",
+      "tags": [
+        "Foundation Models",
+        "Time Series Analysis"
+      ],
+      "image": "qiyao-i.png",
+      "links": {
+        "OpenReview": "https://openreview.net/forum?id=gLOLx4Nluw",
+        "arXiv": "https://arxiv.org/abs/2610.06936",
+        "PDF": "https://arxiv.org/pdf/2610.06936"
+      },
+      "descriptionZh": "QiYao-I 将不规则的观测间隔映射到可学习的时间流形上，并根据采样频率在不同步的变量间传递信息，支持零样本和少样本预测。"
+    },
+    {
+      "title": "ARISE: Retrieval-Augmented Forecasting for Irregular Time Series",
+      "authors": [
+        "Tianen Shen",
+        "Hanyin Cheng",
+        "Linfeng Wang",
+        "Xiangfei Qiu",
+        "Xingjian Wu",
+        "Chenjuan Guo",
+        "Jilin Hu"
+      ],
+      "equalContributors": [],
+      "venue": "ICLR 2027",
+      "year": "2027",
+      "badge": "ARISE",
+      "description": "ARISE learns how far back to look for each forecast. It retrieves past sequences with similar sampling patterns, dynamics and values, then uses what happened next to guide the prediction.",
+      "descriptionZh": "ARISE 为每次预测学习合适的回溯长度，从采样方式、变化趋势和观测值三个角度检索相似的历史片段，再利用这些片段的后续观测辅助预测。",
+      "tags": [
+        "Time Series Analysis"
+      ],
+      "image": "arise.png",
+      "links": {
+        "OpenReview": "https://openreview.net/forum?id=ebI50xHToH",
+        "PDF": "https://openreview.net/pdf?id=ebI50xHToH"
+      }
+    },
     {
       "title": "QiYao-M: Multimodal Time Series Foundation Model with Role-Aware Modeling of Endogenous and Exogenous Modalities",
       "authors": [
@@ -142,44 +170,17 @@ window.homepage = {
       "venue": "arXiv preprint · 2026",
       "year": "2026",
       "badge": "QiYao-M",
-      "description": "A multimodal time series foundation model that distinguishes endogenous and exogenous modalities, combining temporal modeling with retrieval-based adaptation.",
+      "description": "QiYao-M forecasts modalities that evolve with the time series and retrieves relevant external context. It can adapt to a new task without updating the foundation model’s weights.",
       "tags": [
         "Foundation Models",
         "Time Series Analysis"
       ],
       "image": "qiyao-m.png",
       "links": {
-        "Paper": "https://arxiv.org/abs/2609.34842"
+        "arXiv": "https://arxiv.org/abs/2609.34842",
+        "PDF": "https://arxiv.org/pdf/2609.34842"
       },
-      "bibtex": ""
-    },
-    {
-      "title": "QiYao-I: A Manifold Based Foundation Model for Irregular Multivariate Time Series Forecasting",
-      "authors": [
-        "Linfeng Wang",
-        "Ruitong Zhang",
-        "Kai Zhao",
-        "Yang Shu",
-        "Zhongwen Rao",
-        "Meng Wang",
-        "Yijie Li",
-        "Bin Yang",
-        "Chenjuan Guo"
-      ],
-      "equalContributors": [],
-      "venue": "arXiv preprint · 2026",
-      "year": "2026",
-      "badge": "QiYao-I",
-      "description": "A foundation model for forecasting irregular multivariate time series, using sampling-conditioned temporal manifold attention and frequency-aware variable interactions to support zero-shot and few-shot prediction.",
-      "tags": [
-        "Foundation Models",
-        "Time Series Analysis"
-      ],
-      "image": "qiyao-i.png",
-      "links": {
-        "Paper": "https://arxiv.org/abs/2610.06936"
-      },
-      "bibtex": ""
+      "descriptionZh": "QiYao-M 联合预测随时间序列变化的内生模态，并通过检索引入外部信息。适配新任务时无需更新基础模型的参数。"
     },
     {
       "title": "BITS: Rethinking Fair and Comprehensive Evaluation for Irregular Time Series Forecasting",
@@ -203,15 +204,16 @@ window.homepage = {
       "venue": "arXiv preprint · 2026",
       "year": "2026",
       "badge": "BITS",
-      "description": "A benchmark for irregular time series forecasting, with consistent evaluation protocols and complementary metrics across eleven datasets from nine domains.",
+      "description": "How much does the choice of metric change which model ranks first? BITS compares forecasting methods under a shared protocol across 11 datasets from nine domains.",
       "tags": [
         "Time Series Analysis"
       ],
       "image": "bits.png",
       "links": {
-        "Paper": "https://arxiv.org/abs/2609.33303"
+        "arXiv": "https://arxiv.org/abs/2609.33303",
+        "PDF": "https://arxiv.org/pdf/2609.33303"
       },
-      "bibtex": ""
+      "descriptionZh": "换一个评价指标，排名第一的模型还会相同吗？BITS 在九个领域的 11 个数据集上统一评测流程，考察不同指标如何影响模型排名。"
     },
     {
       "title": "UVTD: A Large-Scale Multilabel Data Set for Underwater Vision Tasks",
@@ -230,32 +232,33 @@ window.homepage = {
       "venue": "IEEE Journal of Oceanic Engineering · 50(2), 898–918 · 2025",
       "year": "2025",
       "badge": "UVTD",
-      "description": "",
+      "description": "UVTD brings five underwater vision tasks together on the same 5,380 images, with annotations for enhancement, quality assessment, semantic segmentation, object detection and saliency.",
       "tags": [
         "Computer Vision"
       ],
       "image": "uvtd.png",
       "links": {
-        "Paper": "https://ieeexplore.ieee.org/abstract/document/10850640"
+        "IEEE Xplore": "https://ieeexplore.ieee.org/abstract/document/10850640",
+        "Dataset": "https://github.com/Underwater-Lab-SHU/UVTD"
       },
-      "bibtex": ""
+      "descriptionZh": "UVTD 为同一批 5,380 张水下图像提供五类标注，用于联合研究图像增强、质量评价、语义分割、目标检测和显著性检测。"
     }
   ],
   "education": [
     {
       "period": "2025.09 — Present",
-      "title": "East China Normal University · 华东师范大学",
-      "description": "M.S. Student"
+      "title": "East China Normal University",
+      "description": "M.S. in Data Science and Engineering"
     },
     {
       "period": "2021.09 — 2025.06",
-      "title": "Shanghai University · 上海大学",
-      "description": "Undergraduate Student"
+      "title": "Shanghai University",
+      "description": "Undergraduate studies"
     },
     {
       "period": "2018.09 — 2021.06",
-      "title": "Shanghai Songjiang No. 2 High School · 上海市松江二中",
-      "description": "High School Student"
+      "title": "Shanghai Songjiang No. 2 High School",
+      "description": "High school"
     }
   ],
   "honors": [
@@ -271,141 +274,90 @@ window.homepage = {
     }
   ],
   "service": [],
-  "updated": "2026.10",
-  "researchIntro": [
-    "My current research interests focus on ",
-    {
-      "text": "Foundation Models",
-      "bold": true
-    },
-    " and ",
-    {
-      "text": "Time Series Analysis",
-      "bold": true
-    },
-    ", with an emphasis on:"
-  ],
+  "updated": "2026.12",
   "locales": {
     "zh": {
       "profile": {
         "role": "硕士研究生",
         "institution": "华东师范大学",
-        "tagline": "基础模型 · 时间序列分析",
         "location": "中国，上海",
         "links": [
           {
             "label": "谷歌学术",
-            "url": "https://scholar.google.com/citations?user=cVpjug8AAAAJ&hl=zh-CN"
+            "url": "https://scholar.google.com/citations?user=cVpjug8AAAAJ&hl=zh-CN",
+            "icon": "scholar"
           },
           {
             "label": "GitHub",
-            "url": "https://github.com/Linfeng-Wang-power"
+            "url": "https://github.com/Linfeng-Wang-power",
+            "icon": "github"
           },
           {
             "label": "简历",
-            "url": "汪琳丰 华东师范大学.pdf"
+            "url": "汪琳丰 华东师范大学.pdf",
+            "icon": "file"
           }
         ]
       },
       "bio": [
         [
-          "我目前是上海",
+          "我在",
           {
-            "text": "华东师范大学（ECNU）",
+            "text": "华东师范大学",
             "bold": true
           },
-          "数据科学与工程方向的硕士研究生，也是",
+          "攻读数据科学与工程方向的硕士学位，是",
           {
             "text": "决策智能实验室",
             "url": "https://decisionintelligence.github.io/index"
           },
-          "的成员。我的导师是 ",
+          "的成员。我师从",
           {
-            "text": "Chenjuan Guo",
+            "text": "郭晨娟",
             "url": "https://faculty.ecnu.edu.cn/_s37/gcj/main.psp"
           },
-          " 教授，同时有幸得到 ",
+          "教授，也得到了",
           {
-            "text": "Bin Yang",
+            "text": "杨彬",
             "url": "https://binyangdk.github.io/"
           },
           "、",
           {
-            "text": "Yang Shu",
+            "text": "树扬",
             "url": "https://faculty.ecnu.edu.cn/_s37/sy2/main.psp"
           },
-          " 和 ",
+          "和",
           {
-            "text": "Kai Zhao",
+            "text": "赵锴",
             "url": "https://faculty.ecnu.edu.cn/_s37/zk2_28885/main.psp"
           },
-          " 的指导。"
+          "老师的指导。"
         ],
         [
-          "我的研究主要聚焦于",
+          "我研究",
           {
-            "text": "基础模型",
+            "text": "时间序列预测",
             "bold": true
           },
-          "与",
+          "。除了测量值，测量发生的时间还能告诉我们什么？在 ",
           {
-            "text": "时间序列分析",
-            "bold": true
+            "text": "QiYao-I",
+            "url": "#qiyao-i"
           },
-          "。更多信息请查看我的",
+          " 中，我们让基础模型从不规则的观测间隔中学习。在 ",
           {
-            "text": "简历",
-            "url": "汪琳丰 华东师范大学.pdf"
+            "text": "ARISE",
+            "url": "#arise"
           },
-          "，欢迎通过微信联系我：",
-          {
-            "text": "wlf0435xiao",
-            "bold": true
-          },
-          "。"
+          " 中，我们寻找相似的历史片段，借助它们的后续变化预测未来。"
         ]
-      ],
-      "researchIntro": [
-        "我的研究兴趣主要包括",
-        {
-          "text": "基础模型",
-          "bold": true
-        },
-        "和",
-        {
-          "text": "时间序列分析",
-          "bold": true
-        },
-        "，重点关注："
-      ],
-      "interests": [
-        {
-          "title": "基础模型",
-          "description": "多模态时间序列基础模型、区分内生与外生模态作用的建模方法，以及基于检索的模型适配。",
-          "links": [
-            {
-              "label": "QiYao-M",
-              "url": "https://arxiv.org/abs/2609.34842"
-            }
-          ]
-        },
-        {
-          "title": "时间序列分析",
-          "description": "时间序列预测，以及不规则时间序列预测方法的公平、全面评估。",
-          "links": [
-            {
-              "label": "BITS",
-              "url": "https://arxiv.org/abs/2609.33303"
-            }
-          ]
-        }
       ],
       "experience": [
         {
           "title": "蔚来 · NIO",
           "role": "视觉算法实习生",
           "logo": "nio.png",
-          "description": "负责换电站视觉算法，上线换电站摄像头校准算法。",
+          "description": "参与换电站视觉算法研发，完成站内摄像头标定算法的开发与上线。",
           "period": "2024.11 — 2025.03"
         }
       ],
@@ -413,7 +365,7 @@ window.homepage = {
         {
           "period": "2025.09 — 至今",
           "title": "华东师范大学",
-          "description": "硕士研究生"
+          "description": "数据科学与工程方向硕士研究生"
         },
         {
           "period": "2021.09 — 2025.06",
@@ -437,12 +389,6 @@ window.homepage = {
           "title": "上海市优秀毕业生",
           "description": ""
         }
-      ],
-      "paperDescriptions": [
-        "区分内生与外生模态作用的多模态时间序列基础模型，将时序建模与基于检索的适配相结合。",
-        "面向不规则多变量时间序列预测的基础模型，通过采样条件化的时间流形注意力与频率感知的变量交互，支持零样本和少样本预测。",
-        "面向不规则时间序列预测的基准，覆盖九个领域的十一个数据集，提供统一评估流程与互补指标。",
-        ""
       ]
     }
   }
